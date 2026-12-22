@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is a modern HTML5 page -->
+<html lang="en">
+<!-- Page language is English, for screen readers and search engines -->
+<head>
+  <!-- Head holds info about the page, not visible content -->
+  <meta charset="utf-8">
+  <!-- Lets the page show any character, like é and – -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Makes the page fit phone screens instead of zooming out -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Keeps this concept out of Google so it never competes with the real business -->
+  <title>Rubin's Auto Detailing — Website Concept by Guerz</title>
+  <!-- Text shown on the browser tab -->
+  <meta name="description" content="A homepage concept for Rubin's Auto Detailing on Temple Hill Rd in New Windsor, NY, designed by Guerz.">
+  <!-- Short summary for link previews -->
+  <meta name="theme-color" content="#0A0F1A">
+  <!-- Tints the phone browser bar to match the dark header -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Opens the connection to Google Fonts early so fonts load faster -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Same, for the server that sends the font files -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600;700&display=swap">
+  <!-- Loads two fonts: Sora for headings, Inter for body text -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Loads all the site's styles from one shared file -->
+</head>
+<body>
+  <!-- Body holds everything people see -->
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Hidden link that appears on keyboard focus so keyboard users can jump past the nav -->
+
+  <p class="concept-banner">Concept homepage by <a href="https://guerz.lol">Guerz</a>. Not Rubin's official site.</p>
+  <!-- Honest label so nobody mistakes this for the real site -->
+
+  <header class="site-header">
+    <!-- Top bar with the name and navigation -->
+    <div class="header-inner wrap">
+      <!-- Keeps the header content in the centered column -->
+      <a class="logo" href="#top">Rubin's<span>Auto Detailing</span></a>
+      <!-- The business name, which links back to the top -->
+      <nav aria-label="Main">
+        <!-- Main navigation, labeled for screen readers -->
+        <a class="nav-link" href="#services">Services</a>
+        <!-- Jumps to the services section -->
+        <a class="nav-link" href="#results">Results</a>
+        <!-- Jumps to the before-and-after section -->
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <!-- Jumps to the reviews section -->
+        <a class="nav-link" href="#visit">Visit</a>
+        <!-- Jumps to the address and hours -->
+        <a class="btn btn-primary" href="tel:+18455422688">Call 845-542-2688</a>
+        <!-- Tapping on a phone starts a call -->
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Main content; the skip link lands here -->
+
+    <section id="top" class="hero">
+      <!-- First screen: full-width photo with the headline on top -->
+      <img class="hero-img" src="images/hero.jpg" alt="A dark blue sedan in a bright detailing bay, its fresh ceramic coating beading with water, a microfiber towel over the side mirror" width="1600" height="900">
+      <!-- Hero photo; width and height stop the page jumping while it loads -->
+      <div class="hero-shade"></div>
+      <!-- Dark gradient over the photo so the white text stays readable -->
+      <div class="hero-text wrap">
+        <!-- The words that sit on top of the photo -->
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 74 Google reviews</p>
+        <!-- Star rating badge; the stars are decoration, the text says it for screen readers -->
+        <h1>Showroom shine, right on Temple Hill.</h1>
+        <!-- The one main headline of the page -->
+        <p class="lead">Hand washes, deep interior details, stain removal and ceramic coating in New Windsor. Bring it in dirty. Drive it out like the day you bought it.</p>
+        <!-- Intro paragraph -->
+        <div class="btn-row">
+          <!-- Row of two buttons -->
+          <a class="btn btn-primary btn-lg" href="tel:+18455422688">Call to book</a>
+          <!-- Main action: start a phone call -->
+          <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/rubinsautodetailing">Message on Facebook</a>
+          <!-- Second option: they take bookings through Messenger -->
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts wrap" aria-label="Quick facts">
+      <!-- Four quick-fact cards in a list, pulled up over the hero's bottom edge -->
+      <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat, 8 AM – 6 PM</span></li>
+      <!-- Hours card -->
+      <li class="fact"><span class="fact-label">Closed</span><span class="fact-value">Sundays</span></li>
+      <!-- Day off card -->
+      <li class="fact"><span class="fact-label">Find us</span><span class="fact-value">130 Temple Hill Rd</span></li>
+      <!-- Address card -->
+      <li class="fact"><span class="fact-label">Rated</span><span class="fact-value">4.9 ★ on Google</span></li>
+      <!-- Rating card -->
+    </ul>
+
+    <section id="services" class="services wrap" aria-labelledby="services-title">
+      <!-- What Rubin's does, as four cards -->
+      <p class="eyebrow">Services</p>
+      <!-- Small label above the heading -->
+      <h2 id="services-title">Every inch, inside and out.</h2>
+      <!-- Section heading; the id lets the section be named by it -->
+      <div class="card-grid">
+        <!-- Grid of service cards that stack on phones -->
+        <article class="service-card">
+          <!-- One service -->
+          <span class="service-num" aria-hidden="true">01</span>
+          <!-- Decorative number -->
+          <h3>Exterior wash &amp; detail</h3>
+          <!-- Service name -->
+          <p>A careful hand wash, decontamination and finish that brings the gloss back without swirl marks.</p>
+          <!-- What it is -->
+        </article>
+        <article class="service-card">
+          <!-- One service -->
+          <span class="service-num" aria-hidden="true">02</span>
+          <!-- Decorative number -->
+          <h3>Full interior detail</h3>
+          <!-- Service name -->
+          <p>Vacuum, shampoo, steam and wipe-down of every surface, from carpets and mats to vents and cupholders.</p>
+          <!-- What it is -->
+        </article>
+        <article class="service-card">
+          <!-- One service -->
+          <span class="service-num" aria-hidden="true">03</span>
+          <!-- Decorative number -->
+          <h3>Stain &amp; leather care</h3>
+          <!-- Service name -->
+          <p>Coffee, food and even set-in paint stains lifted out, and leather cleaned and conditioned so it stays soft.</p>
+          <!-- What it is -->
+        </article>
+        <article class="service-card">
+          <!-- One service -->
+          <span class="service-num" aria-hidden="true">04</span>
+          <!-- Decorative number -->
+          <h3>Ceramic coating</h3>
+          <!-- Service name -->
+          <p>A hard, glossy layer that protects cars parked outside from sun, salt and grime, and makes every wash easier.</p>
+          <!-- What it is -->
+        </article>
+      </div>
+      <p class="quote-note">Every car is different, so pricing is by quote. <a href="tel:+18455422688">Call for yours</a>.</p>
+      <!-- Honest note instead of made-up prices -->
+    </section>
+
+    <section id="results" class="results" aria-labelledby="results-title">
+      <!-- Dark band with the before-and-after slider -->
+      <div class="results-inner wrap">
+        <!-- Two columns: words and the slider -->
+        <div class="results-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Results</p>
+          <!-- Small label -->
+          <h2 id="results-title">Drag the line. See the difference.</h2>
+          <!-- Section heading -->
+          <p>Same seat, same car. Left is how it came in. Right is how it went home.</p>
+          <!-- Explains the slider -->
+        </div>
+        <div class="compare" data-compare>
+          <!-- The slider box; data-compare is how the script finds it -->
+          <img class="compare-img" src="images/after.jpg" alt="After: the same gray cloth seat, spotless and like new" width="1000" height="1132" loading="lazy">
+          <!-- Bottom layer: the clean seat -->
+          <div class="compare-before">
+            <!-- Top layer, cropped from the right by the slider -->
+            <img class="compare-img" src="images/before.jpg" alt="Before: a gray cloth car seat covered in coffee stains and crumbs" width="1000" height="1132" loading="lazy">
+            <!-- The dirty seat -->
+          </div>
+          <span class="compare-line" aria-hidden="true"></span>
+          <!-- The visible divider with its round handle -->
+          <span class="tag tag-before" aria-hidden="true">Before</span>
+          <!-- Label in the top-left corner -->
+          <span class="tag tag-after" aria-hidden="true">After</span>
+          <!-- Label in the top-right corner -->
+          <label class="sr-only" for="compare-range">Slide to compare before and after</label>
+          <!-- Name for the slider, read by screen readers only -->
+          <input class="compare-range" id="compare-range" type="range" min="0" max="100" value="50">
+          <!-- Invisible range input stretched over the box: it does the dragging and works with arrow keys -->
+        </div>
+      </div>
+    </section>
+
+    <section class="inside wrap" aria-labelledby="inside-title">
+      <!-- Interior photo with the three-step process -->
+      <img class="inside-img" src="images/interior.jpg" alt="The open driver's door of a freshly detailed car, showing clean brown leather seats, dash and carpet" width="1200" height="1600" loading="lazy">
+      <!-- Tall interior photo -->
+      <div class="inside-text">
+        <!-- Right column -->
+        <p class="eyebrow">How it works</p>
+        <!-- Small label -->
+        <h2 id="inside-title">Three steps to a car you'll want to sit in.</h2>
+        <!-- Section heading -->
+        <ol class="steps">
+          <!-- Numbered list of steps -->
+          <li><strong>Call or message.</strong> Tell Rubin what the car needs and pick a time.</li>
+          <!-- Step one -->
+          <li><strong>Drop it off.</strong> Bring it to 130 Temple Hill Rd, Monday to Saturday.</li>
+          <!-- Step two -->
+          <li><strong>Pick it up.</strong> Clean, protected and ready to roll.</li>
+          <!-- Step three -->
+        </ol>
+        <a class="btn btn-primary btn-lg" href="tel:+18455422688">Book a detail</a>
+        <!-- Button at the end of the steps -->
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
+      <!-- Real customer quotes from Google -->
+      <div class="wrap">
+        <!-- Centered column -->
+        <p class="eyebrow">Reviews</p>
+        <!-- Small label -->
+        <h2 id="reviews-title">4.9 stars. 74 reviews. Here's why.</h2>
+        <!-- Section heading -->
+        <div class="card-grid">
+          <!-- Grid of review cards -->
+          <figure class="review">
+            <!-- One review; figure pairs a quote with its source -->
+            <blockquote>"Rubin works miracles! The paint stain was gone and the vehicle looked cleaner than when I first bought it."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"My 2011 Sonata with 220,000 miles on it… Rubin's was able to bring it back to its former glory."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+          <figure class="review">
+            <!-- One review -->
+            <blockquote>"Had Rubin apply a ceramic coating and could not be happier. Great service, quality work, and reasonably priced."</blockquote>
+            <!-- The quote -->
+            <figcaption>Google review</figcaption>
+            <!-- Where the quote came from -->
+          </figure>
+        </div>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rubin%27s+Auto+Detailing+130+Temple+Hill+Rd+New+Windsor+NY">Read all reviews on Google</a>
+        <!-- Link to the full list of reviews -->
+      </div>
+    </section>
+
+    <section id="visit" class="visit" aria-labelledby="visit-title">
+      <!-- Dark band with address, phone and hours -->
+      <div class="visit-inner wrap">
+        <!-- Two columns -->
+        <div class="visit-text">
+          <!-- Left column -->
+          <p class="eyebrow eyebrow-light">Visit</p>
+          <!-- Small label -->
+          <h2 id="visit-title">Come see Rubin.</h2>
+          <!-- Section heading -->
+          <address>130 Temple Hill Rd<br>New Windsor, NY 12553</address>
+          <!-- Street address -->
+          <p><a class="phone" href="tel:+18455422688">845-542-2688</a></p>
+          <!-- Phone number that starts a call -->
+          <div class="btn-row">
+            <!-- Two buttons -->
+            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=130+Temple+Hill+Rd+New+Windsor+NY+12553">Get directions</a>
+            <!-- Opens directions in Maps -->
+            <a class="btn btn-ghost" href="https://www.facebook.com/rubinsautodetailing">See the work on Facebook</a>
+            <!-- Their Facebook page with before-and-after videos -->
+          </div>
+        </div>
+        <dl class="hours-table">
+          <!-- Hours as a list of day and time pairs -->
+          <div class="hours-row"><dt>Monday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Monday -->
+          <div class="hours-row"><dt>Tuesday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Tuesday -->
+          <div class="hours-row"><dt>Wednesday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Wednesday -->
+          <div class="hours-row"><dt>Thursday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Thursday -->
+          <div class="hours-row"><dt>Friday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Friday -->
+          <div class="hours-row"><dt>Saturday</dt><dd>8 AM – 6 PM</dd></div>
+          <!-- Saturday -->
+          <div class="hours-row closed"><dt>Sunday</dt><dd>Closed</dd></div>
+          <!-- Sunday, styled dimmer -->
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <!-- Small print at the bottom -->
+    <p>© 2026 Rubin's Auto Detailing · New Windsor, NY</p>
+    <!-- Business name line -->
+    <p>Concept by <a href="https://guerz.lol">Guerz</a> · Photos are illustrations</p>
+    <!-- Credit, plus an honest note that the photos aren't Rubin's own -->
+  </footer>
+
+  <script src="compare.js" defer></script>
+  <!-- Loads the slider script after the page is built; without it the page still works -->
+</body>
+</html>
