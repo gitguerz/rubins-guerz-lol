@@ -22,10 +22,28 @@
   <!-- Same, for the server that sends the font files -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600;700&display=swap">
   <!-- Loads two fonts: Sora for headings, Inter for body text -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <!-- Loads all the site's styles from one shared file -->
+  <!-- The block below is business info written for Google, not for people: it helps the shop show up in Maps and search. Values come from its Google listing and its current site. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoWash",
+    "name": "Rubin's Auto Detailing",
+    "telephone": "+1-845-542-2688",
+    "address": { "@type": "PostalAddress", "streetAddress": "130 Temple Hill Rd", "addressLocality": "New Windsor", "addressRegion": "NY", "postalCode": "12553", "addressCountry": "US" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 41.4565784, "longitude": -74.0585506 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00" }
+    ],
+    "knowsLanguage": ["en", "es"],
+    "sameAs": ["https://www.facebook.com/rubinsautodetailing"],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.9, "reviewCount": 74 }
+  }
+  </script>
+  <!-- End of the business info for Google -->
 </head>
-<body>
+<body class="rubins">
   <!-- Body holds everything people see -->
 
   <a class="skip-link" href="#main">Skip to content</a>
@@ -87,7 +105,7 @@
       <!-- Four quick-fact cards in a list, pulled up over the hero's bottom edge -->
       <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat, 8 AM – 6 PM</span></li>
       <!-- Hours card -->
-      <li class="fact"><span class="fact-label">Closed</span><span class="fact-value">Sundays</span></li>
+      <li class="fact"><span class="fact-label">Experience</span><span class="fact-value">Almost 28 years</span></li>
       <!-- Day off card -->
       <li class="fact"><span class="fact-label">Find us</span><span class="fact-value">130 Temple Hill Rd</span></li>
       <!-- Address card -->
@@ -236,8 +254,13 @@
             <!-- Where the quote came from -->
           </figure>
         </div>
-        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rubin%27s+Auto+Detailing+130+Temple+Hill+Rd+New+Windsor+NY">Read all reviews on Google</a>
-        <!-- Link to the full list of reviews -->
+        <div class="link-row">
+          <!-- Two review links side by side -->
+          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rubin%27s+Auto+Detailing+130+Temple+Hill+Rd+New+Windsor+NY">Read all reviews on Google</a>
+          <!-- Link to the full list of reviews -->
+          <a class="text-link" href="https://search.google.com/local/writereview?placeid=ChIJ2Y4YfXQt3YkRQDWeVlmLUc8">Leave a review</a>
+          <!-- Opens Google's write-a-review box for the shop -->
+        </div>
       </div>
     </section>
 
@@ -253,12 +276,16 @@
           <!-- Section heading -->
           <address>130 Temple Hill Rd<br>New Windsor, NY 12553</address>
           <!-- Street address -->
+          <p>Hablamos español. Easy to reach from Vails Gate, Newburgh and Cornwall.</p>
+          <!-- Street address -->
           <p><a class="phone" href="tel:+18455422688">845-542-2688</a></p>
           <!-- Phone number that starts a call -->
           <div class="btn-row">
             <!-- Two buttons -->
             <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=130+Temple+Hill+Rd+New+Windsor+NY+12553">Get directions</a>
             <!-- Opens directions in Maps -->
+            <a class="btn btn-ghost" href="https://wa.me/18455422688">Message on WhatsApp</a>
+            <!-- Opens a WhatsApp chat with the shop, the way Rubin's own site does -->
             <a class="btn btn-ghost" href="https://www.facebook.com/rubinsautodetailing">See the work on Facebook</a>
             <!-- Their Facebook page with before-and-after videos -->
           </div>
@@ -283,6 +310,16 @@
       </div>
     </section>
   </main>
+
+  <nav class="action-bar" aria-label="Quick actions">
+    <!-- Bar pinned to the bottom of phone screens -->
+    <a class="action-main" href="tel:+18455422688">Call</a>
+    <!-- Starts a phone call -->
+    <a href="https://wa.me/18455422688">WhatsApp</a>
+    <!-- Opens a WhatsApp chat -->
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=130+Temple+Hill+Rd+New+Windsor+NY+12553">Directions</a>
+    <!-- Opens directions in Maps -->
+  </nav>
 
   <footer class="site-footer wrap">
     <!-- Small print at the bottom -->

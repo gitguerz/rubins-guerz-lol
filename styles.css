@@ -152,3 +152,45 @@ section[id] { scroll-margin-top: 84px; }      /* sections stop below the sticky 
   .hero-shade { background: linear-gradient(0deg, rgba(10, 15, 26, 0.96) 0%, rgba(10, 15, 26, 0.7) 50%, rgba(10, 15, 26, 0.1) 100%); } /* one bottom-up gradient on narrow screens */
   .hero-img { object-position: 70% 50%; } /* keep the car's front in view */
 }
+
+/* ===== Rubin's own look: fresh clear coat with water beading on it ===== */
+.rubins { --clearcoat: #0C1B33; --clearcoat-hi: #1F3C6E; --ceramic: #6FE0FF; --foam: #F4FBFF; --wax: #D7E3F0; background: var(--foam); } /* deep metallic blue paint, ceramic-blue highlight, foam white */
+.rubins h1, .rubins h2 { letter-spacing: -0.02em; } /* tight, modern Sora headings */
+.rubins h2 { color: var(--clearcoat); } /* dark headings on light bands */
+.rubins .visit h2, .rubins .results h2 { color: #fff; } /* white on dark bands */
+.rubins .hero-shade { background: linear-gradient(90deg, rgba(12, 27, 51, 0.92) 0%, rgba(12, 27, 51, 0.55) 45%, rgba(12, 27, 51, 0.05) 75%), linear-gradient(0deg, rgba(12, 27, 51, 0.95) 0%, rgba(12, 27, 51, 0) 55%); } /* paint-blue shade */
+.rubins .site-header, .rubins .visit { background-color: var(--clearcoat); } /* paint-blue header and visit band */
+.rubins .flag-stripe { height: 8px; background: linear-gradient(90deg, var(--clearcoat-hi), var(--ceramic) 50%, var(--clearcoat-hi)); } /* a streak of light across fresh paint */
+.rubins .eyebrow, .rubins .fact-label { text-transform: none; letter-spacing: 0; font-size: 1rem; color: #1A6FA8; } /* plain blue labels */
+.rubins .eyebrow-light { color: var(--ceramic); } /* ceramic blue labels on dark */
+.rubins .logo span { color: var(--ceramic); } /* ceramic line under the name */
+
+/* The before-and-after band is glossy paint with water beads sitting on it */
+.rubins .results { background-color: var(--clearcoat); background-image: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55) 0 1.5px, rgba(255, 255, 255, 0.12) 2.5px, rgba(111, 224, 255, 0.08) 6px, transparent 7px), radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.45) 0 1px, rgba(255, 255, 255, 0.1) 2px, transparent 4.5px), linear-gradient(120deg, transparent 30%, rgba(111, 224, 255, 0.12) 45%, transparent 60%); background-size: 46px 52px, 23px 29px, 100% 100%; background-position: 0 0, 11px 17px, 0 0; } /* two sizes of beads in a staggered pattern, plus a light streak like a showroom reflection */
+.rubins .results-text p:last-child { color: #CFE4F5; } /* readable explainer text */
+.rubins .compare { box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.9), 0 0 40px rgba(111, 224, 255, 0.35); } /* slider framed in white with a soft blue glow */
+.rubins .tag { background: var(--ceramic); color: var(--clearcoat); } /* ceramic-blue Before and After tags */
+
+/* Clean panels, ceramic-blue details */
+.rubins .service-card, .rubins .fact, .rubins .steps li, .rubins .review { border: 0; box-shadow: none; border-radius: 14px; } /* plain panels */
+.rubins .service-card { background: linear-gradient(160deg, #fff 60%, var(--wax)); border-top: 4px solid var(--ceramic); } /* a little wax shine at the bottom */
+.rubins .service-card:hover { transform: none; } /* no hover lift */
+.rubins .btn-primary { background: var(--clearcoat-hi); box-shadow: none; } /* paint-blue button */
+.rubins .btn-primary:hover { background: var(--clearcoat); } /* darker on hover */
+.rubins .hero .btn-primary, .rubins .site-header .btn-primary, .rubins .visit .btn-primary { background: var(--ceramic); color: var(--clearcoat); } /* ceramic buttons on dark */
+.rubins .steps li::before { background: var(--clearcoat-hi); } /* blue number disc */
+.rubins .text-link { color: #1A6FA8; } /* blue links */
+.rubins .phone { color: var(--ceramic); } /* ceramic phone number on dark */
+.rubins .link-row { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 28px; } /* review links side by side */
+.rubins .link-row .text-link { margin-top: 0; } /* the row holds the space above */
+
+/* ===== Phone action bar ===== */
+.action-bar { display: none; } /* hidden on bigger screens */
+@media (max-width: 640px) {
+  .rubins .action-bar { display: grid; grid-template-columns: 1fr 1.2fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; } /* three buttons pinned to the bottom */
+  .rubins .action-bar a { padding: 16px 6px; text-align: center; font-weight: 700; text-decoration: none; color: #fff; background: var(--clearcoat); } /* paint-blue buttons */
+  .rubins .action-bar .action-main { background: var(--ceramic); color: var(--clearcoat); } /* ceramic Call button */
+  .rubins { padding-bottom: 60px; } /* room so the bar never covers the footer */
+  .rubins .hero .btn-row { display: none; } /* the bottom bar already has these */
+}
+.rubins .results { background-image: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.6) 0 1.5px, rgba(255, 255, 255, 0.14) 3px, rgba(111, 224, 255, 0.08) 7px, transparent 8px), radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.5) 0 1px, rgba(255, 255, 255, 0.1) 2px, transparent 4px), radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55) 0 2px, rgba(255, 255, 255, 0.12) 4px, rgba(111, 224, 255, 0.06) 10px, transparent 11px), linear-gradient(120deg, transparent 30%, rgba(111, 224, 255, 0.12) 45%, transparent 60%); background-size: 97px 83px, 41px 59px, 173px 151px, 100% 100%; background-position: 13px 7px, 29px 41px, 61px 97px, 0 0; } /* three bead sizes on uneven grids so they look scattered, like real water on wax */
