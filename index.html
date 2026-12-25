@@ -1,335 +1,124 @@
 <!DOCTYPE html>
-<!-- Tells the browser this is a modern HTML5 page -->
 <html lang="en">
-<!-- Page language is English, for screen readers and search engines -->
 <head>
-  <!-- Head holds info about the page, not visible content -->
-  <meta charset="utf-8">
-  <!-- Lets the page show any character, like é and – -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Makes the page fit phone screens instead of zooming out -->
-  <meta name="robots" content="noindex, nofollow">
-  <!-- Keeps this concept out of Google so it never competes with the real business -->
-  <title>Rubin's Auto Detailing — Website Concept by Guerz</title>
-  <!-- Text shown on the browser tab -->
-  <meta name="description" content="A homepage concept for Rubin's Auto Detailing on Temple Hill Rd in New Windsor, NY, designed by Guerz.">
-  <!-- Short summary for link previews -->
-  <meta name="theme-color" content="#0A0F1A">
-  <!-- Tints the phone browser bar to match the dark header -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <!-- Opens the connection to Google Fonts early so fonts load faster -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Same, for the server that sends the font files -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600;700&display=swap">
-  <!-- Loads two fonts: Sora for headings, Inter for body text -->
-  <link rel="stylesheet" href="styles.css?v=2">
-  <!-- Loads all the site's styles from one shared file -->
-  <!-- The block below is business info written for Google, not for people: it helps the shop show up in Maps and search. Values come from its Google listing and its current site. -->
+  <meta charset="utf-8">                                                       <!-- text encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">         <!-- fit phones -->
+  <title>Rubin's Auto Detailing, New Windsor NY | Concept by Guerz</title>     <!-- tab title -->
+  <meta name="description" content="Concept homepage for Rubin's Auto Detailing at 130 Temple Hill Rd in New Windsor, NY. Hand washes, interiors, stain removal and ceramic coating. 4.9 stars from 74 Google reviews. English y español."> <!-- search snippet -->
+  <meta name="robots" content="noindex">                                       <!-- a concept, keep it out of search -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">                  <!-- warm up the font server -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>         <!-- and its file server -->
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rubik:wght@400;600&display=swap" rel="stylesheet"> <!-- squared-off Chakra Petch for headings, Rubik to read -->
+  <link rel="stylesheet" href="styles.css?v=20261225a">                        <!-- all the styles, date-stamped so browsers fetch the new file -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutoWash",
     "name": "Rubin's Auto Detailing",
     "telephone": "+1-845-542-2688",
+    "url": "https://rubinsautodetailing.us/",
     "address": { "@type": "PostalAddress", "streetAddress": "130 Temple Hill Rd", "addressLocality": "New Windsor", "addressRegion": "NY", "postalCode": "12553", "addressCountry": "US" },
     "geo": { "@type": "GeoCoordinates", "latitude": 41.4565784, "longitude": -74.0585506 },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00" }
     ],
     "knowsLanguage": ["en", "es"],
-    "sameAs": ["https://www.facebook.com/rubinsautodetailing"],
     "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.9, "reviewCount": 74 }
   }
-  </script>
-  <!-- End of the business info for Google -->
+  </script> <!-- facts for search engines and maps -->
 </head>
-<body class="rubins">
-  <!-- Body holds everything people see -->
+<body>
+  <p class="concept" data-i18n="concept">Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Rubin's official site. The car panel and the water are drawn in code.</p> <!-- honest banner -->
 
-  <a class="skip-link" href="#main">Skip to content</a>
-  <!-- Hidden link that appears on keyboard focus so keyboard users can jump past the nav -->
-
-  <p class="concept-banner">Concept homepage by <a href="https://guerz.lol">Guerz</a>. Not Rubin's official site.</p>
-  <!-- Honest label so nobody mistakes this for the real site -->
-
-  <header class="site-header">
-    <!-- Top bar with the name and navigation -->
-    <div class="header-inner wrap">
-      <!-- Keeps the header content in the centered column -->
-      <a class="logo" href="#top">Rubin's<span>Auto Detailing</span></a>
-      <!-- The business name, which links back to the top -->
-      <nav aria-label="Main">
-        <!-- Main navigation, labeled for screen readers -->
-        <a class="nav-link" href="#services">Services</a>
-        <!-- Jumps to the services section -->
-        <a class="nav-link" href="#results">Results</a>
-        <!-- Jumps to the before-and-after section -->
-        <a class="nav-link" href="#reviews">Reviews</a>
-        <!-- Jumps to the reviews section -->
-        <a class="nav-link" href="#visit">Visit</a>
-        <!-- Jumps to the address and hours -->
-        <a class="btn btn-primary" href="tel:+18455422688">Call 845-542-2688</a>
-        <!-- Tapping on a phone starts a call -->
-      </nav>
-    </div>
+  <header class="top">
+    <a class="brand" href="#main">Rubin's <b>Auto Detailing</b></a>                <!-- name -->
+    <nav class="nav" aria-label="Main">
+      <a href="#services" data-i18n="nav1">Services</a>
+      <a href="#reviews" data-i18n="nav2">Reviews</a>
+      <a href="#visit" data-i18n="nav3">Hours &amp; visit</a>
+    </nav>
+    <button type="button" class="lang" id="lang" aria-label="Español">ES</button>  <!-- English / español switch -->
+    <p class="open-badge" id="open-badge">Mon to Sat</p>                           <!-- the script turns this into open or closed -->
+    <a class="btn btn-wax" href="https://wa.me/18455422688" data-i18n="whatsapp">WhatsApp Rubin</a> <!-- his real WhatsApp -->
   </header>
 
   <main id="main">
-    <!-- Main content; the skip link lands here -->
-
-    <section id="top" class="hero">
-      <!-- First screen: full-width photo with the headline on top -->
-      <img class="hero-img" src="images/hero.jpg" alt="A dark blue sedan in a bright detailing bay, its fresh ceramic coating beading with water, a microfiber towel over the side mirror" width="1600" height="900">
-      <!-- Hero photo; width and height stop the page jumping while it loads -->
-      <div class="hero-shade"></div>
-      <!-- Dark gradient over the photo so the white text stays readable -->
-      <div class="hero-text wrap">
-        <!-- The words that sit on top of the photo -->
-        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 74 Google reviews</p>
-        <!-- Star rating badge; the stars are decoration, the text says it for screen readers -->
-        <h1>Showroom shine, right on Temple Hill.</h1>
-        <!-- The one main headline of the page -->
-        <p class="lead">Hand washes, deep interior details, stain removal and ceramic coating in New Windsor. Bring it in dirty. Drive it out like the day you bought it.</p>
-        <!-- Intro paragraph -->
-        <div class="btn-row">
-          <!-- Row of two buttons -->
-          <a class="btn btn-primary btn-lg" href="tel:+18455422688">Call to book</a>
-          <!-- Main action: start a phone call -->
-          <a class="btn btn-ghost btn-lg" href="https://www.facebook.com/rubinsautodetailing">Message on Facebook</a>
-          <!-- Second option: they take bookings through Messenger -->
-        </div>
-      </div>
-    </section>
-
-    <ul class="facts wrap" aria-label="Quick facts">
-      <!-- Four quick-fact cards in a list, pulled up over the hero's bottom edge -->
-      <li class="fact"><span class="fact-label">Open</span><span class="fact-value">Mon – Sat, 8 AM – 6 PM</span></li>
-      <!-- Hours card -->
-      <li class="fact"><span class="fact-label">Experience</span><span class="fact-value">Almost 28 years</span></li>
-      <!-- Experience card -->
-      <li class="fact"><span class="fact-label">Find us</span><span class="fact-value">130 Temple Hill Rd</span></li>
-      <!-- Address card -->
-      <li class="fact"><span class="fact-label">Rated</span><span class="fact-value">4.9 ★ on Google</span></li>
-      <!-- Rating card -->
-    </ul>
-
-    <section id="services" class="services wrap" aria-labelledby="services-title">
-      <!-- What Rubin's does, as four cards -->
-      <p class="eyebrow">Services</p>
-      <!-- Small label above the heading -->
-      <h2 id="services-title">Every inch, inside and out.</h2>
-      <!-- Section heading; the id lets the section be named by it -->
-      <div class="card-grid">
-        <!-- Grid of service cards that stack on phones -->
-        <article class="service-card">
-          <!-- One service -->
-          <span class="service-num" aria-hidden="true">01</span>
-          <!-- Decorative number -->
-          <h3>Exterior wash &amp; detail</h3>
-          <!-- Service name -->
-          <p>A careful hand wash, decontamination and finish that brings the gloss back without swirl marks.</p>
-          <!-- What it is -->
-        </article>
-        <article class="service-card">
-          <!-- One service -->
-          <span class="service-num" aria-hidden="true">02</span>
-          <!-- Decorative number -->
-          <h3>Full interior detail</h3>
-          <!-- Service name -->
-          <p>Vacuum, shampoo, steam and wipe-down of every surface, from carpets and mats to vents and cupholders.</p>
-          <!-- What it is -->
-        </article>
-        <article class="service-card">
-          <!-- One service -->
-          <span class="service-num" aria-hidden="true">03</span>
-          <!-- Decorative number -->
-          <h3>Stain &amp; leather care</h3>
-          <!-- Service name -->
-          <p>Coffee, food and even set-in paint stains lifted out, and leather cleaned and conditioned so it stays soft.</p>
-          <!-- What it is -->
-        </article>
-        <article class="service-card">
-          <!-- One service -->
-          <span class="service-num" aria-hidden="true">04</span>
-          <!-- Decorative number -->
-          <h3>Ceramic coating</h3>
-          <!-- Service name -->
-          <p>A hard, glossy layer that protects cars parked outside from sun, salt and grime, and makes every wash easier.</p>
-          <!-- What it is -->
-        </article>
-      </div>
-      <p class="quote-note">Every car is different, so pricing is by quote. <a href="tel:+18455422688">Call for yours</a>.</p>
-      <!-- Honest note instead of made-up prices -->
-    </section>
-
-    <section id="results" class="results" aria-labelledby="results-title">
-      <!-- Dark band with the before-and-after slider -->
-      <div class="results-inner wrap">
-        <!-- Two columns: words and the slider -->
-        <div class="results-text">
-          <!-- Left column -->
-          <p class="eyebrow eyebrow-light">Results</p>
-          <!-- Small label -->
-          <h2 id="results-title">Drag the line. See the difference.</h2>
-          <!-- Section heading -->
-          <p>Same seat, same car. Left is how it came in. Right is how it went home.</p>
-          <!-- Explains the slider -->
-        </div>
-        <div class="compare" data-compare>
-          <!-- The slider box; data-compare is how the script finds it -->
-          <img class="compare-img" src="images/after.jpg" alt="After: the same gray cloth seat, spotless and like new" width="1000" height="1132" loading="lazy">
-          <!-- Bottom layer: the clean seat -->
-          <div class="compare-before">
-            <!-- Top layer, cropped from the right by the slider -->
-            <img class="compare-img" src="images/before.jpg" alt="Before: a gray cloth car seat covered in coffee stains and crumbs" width="1000" height="1132" loading="lazy">
-            <!-- The dirty seat -->
-          </div>
-          <span class="compare-line" aria-hidden="true"></span>
-          <!-- The visible divider with its round handle -->
-          <span class="tag tag-before" aria-hidden="true">Before</span>
-          <!-- Label in the top-left corner -->
-          <span class="tag tag-after" aria-hidden="true">After</span>
-          <!-- Label in the top-right corner -->
-          <label class="sr-only" for="compare-range">Slide to compare before and after</label>
-          <!-- Name for the slider, read by screen readers only -->
-          <input class="compare-range" id="compare-range" type="range" min="0" max="100" value="50">
-          <!-- Invisible range input stretched over the box: it does the dragging and works with arrow keys -->
-        </div>
-      </div>
-    </section>
-
-    <section class="inside wrap" aria-labelledby="inside-title">
-      <!-- Interior photo with the three-step process -->
-      <img class="inside-img" src="images/interior.jpg" alt="The open driver's door of a freshly detailed car, showing clean brown leather seats, dash and carpet" width="1200" height="1600" loading="lazy">
-      <!-- Tall interior photo -->
-      <div class="inside-text">
-        <!-- Right column -->
-        <p class="eyebrow">How it works</p>
-        <!-- Small label -->
-        <h2 id="inside-title">Three steps to a car you'll want to sit in.</h2>
-        <!-- Section heading -->
-        <ol class="steps">
-          <!-- Numbered list of steps -->
-          <li><strong>Call or message.</strong> Tell Rubin what the car needs and pick a time.</li>
-          <!-- Step one -->
-          <li><strong>Drop it off.</strong> Bring it to 130 Temple Hill Rd, Monday to Saturday.</li>
-          <!-- Step two -->
-          <li><strong>Pick it up.</strong> Clean, protected and ready to roll.</li>
-          <!-- Step three -->
+    <!-- HERO: wash it, coat it, rain test -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title" data-i18n="h1">Wash it. Coat it. <span>Watch it rain.</span></h1>
+        <ol class="steps" aria-label="Steps">                                       <!-- where you are -->
+          <li id="s1" class="on" data-i18n="step1">Wash</li><li id="s2" data-i18n="step2">Coat</li><li id="s3" data-i18n="step3">Rain test</li>
         </ol>
-        <a class="btn btn-primary btn-lg" href="tel:+18455422688">Book a detail</a>
-        <!-- Button at the end of the steps -->
+        <p class="hint" id="hint" data-i18n="hint1">Drag across the mud to blast it off.</p> <!-- what to do -->
+        <div class="hero-actions">
+          <button type="button" class="btn btn-ghost" id="auto" data-i18n="auto">Wash it for me</button> <!-- does the step for you -->
+          <button type="button" class="btn btn-ghost" id="hand-on" data-i18n="hand">Use my hand</button>  <!-- camera -->
+          <a class="btn btn-wax" href="tel:+18455422688" data-i18n="call">Call 845-542-2688</a>          <!-- the real action -->
+        </div>
+        <p class="privacy" data-i18n="privacy">The camera stays on your device. Nothing is recorded or uploaded.</p> <!-- privacy promise -->
       </div>
+      <canvas id="panel" aria-label="A glossy blue car door covered in mud. Drag to pressure-wash it, then coat it and watch rain bead off."></canvas> <!-- the car panel -->
     </section>
 
-    <section id="reviews" class="reviews" aria-labelledby="reviews-title">
-      <!-- Real customer quotes from Google -->
-      <div class="wrap">
-        <!-- Centered column -->
-        <p class="eyebrow">Reviews</p>
-        <!-- Small label -->
-        <h2 id="reviews-title">4.9 stars. 74 reviews. Here's why.</h2>
-        <!-- Section heading -->
-        <div class="card-grid">
-          <!-- Grid of review cards -->
-          <figure class="review">
-            <!-- One review; figure pairs a quote with its source -->
-            <blockquote>"Rubin works miracles! The paint stain was gone and the vehicle looked cleaner than when I first bought it."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-          <figure class="review">
-            <!-- One review -->
-            <blockquote>"My 2011 Sonata with 220,000 miles on it… Rubin's was able to bring it back to its former glory."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-          <figure class="review">
-            <!-- One review -->
-            <blockquote>"Had Rubin apply a ceramic coating and could not be happier. Great service, quality work, and reasonably priced."</blockquote>
-            <!-- The quote -->
-            <figcaption>Google review</figcaption>
-            <!-- Where the quote came from -->
-          </figure>
-        </div>
-        <div class="link-row">
-          <!-- Two review links side by side -->
-          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rubin%27s+Auto+Detailing+130+Temple+Hill+Rd+New+Windsor+NY">Read all reviews on Google</a>
-          <!-- Link to the full list of reviews -->
-          <a class="text-link" href="https://search.google.com/local/writereview?placeid=ChIJ2Y4YfXQt3YkRQDWeVlmLUc8">Leave a review</a>
-          <!-- Opens Google's write-a-review box for the shop -->
-        </div>
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <h2 id="services-title" data-i18n="servicesTitle">Inside and out, every inch</h2>
+      <p class="years" data-i18n="years">Almost 28 years of detailing, by Rubin's own count.</p>
+      <div class="bays">
+        <article class="bay-card"><h3 data-i18n="sv1">Wash and exterior</h3><p data-i18n="sv1p">Washed and detailed until the gloss comes back.</p></article>
+        <article class="bay-card"><h3 data-i18n="sv2">Full interior</h3><p data-i18n="sv2p">Seats, carpets, mats and every surface, for daily drivers and the cars that get abused.</p></article>
+        <article class="bay-card"><h3 data-i18n="sv3">Stains and leather</h3><p data-i18n="sv3p">Even the stains you've given up on. One customer had paint on her leather for years.</p></article>
+        <article class="bay-card bay-card-hot"><h3 data-i18n="sv4">Ceramic coating</h3><p data-i18n="sv4p">For cars that live outside. Water beads and rolls off, just like the demo up top.</p></article>
       </div>
+      <p class="quote-note" data-i18n="quoteNote">Every car is different, so pricing is by quote. Send a photo on WhatsApp.</p>
     </section>
 
-    <section id="visit" class="visit" aria-labelledby="visit-title">
-      <!-- Dark band with address, phone and hours -->
-      <div class="visit-inner wrap">
-        <!-- Two columns -->
-        <div class="visit-text">
-          <!-- Left column -->
-          <p class="eyebrow eyebrow-light">Visit</p>
-          <!-- Small label -->
-          <h2 id="visit-title">Come see Rubin.</h2>
-          <!-- Section heading -->
-          <address>130 Temple Hill Rd<br>New Windsor, NY 12553</address>
-          <!-- Street address -->
-          <p>Hablamos español. Easy to reach from Vails Gate, Newburgh and Cornwall.</p>
-          <!-- Spanish spoken here, plus the nearby towns it serves -->
-          <p><a class="phone" href="tel:+18455422688">845-542-2688</a></p>
-          <!-- Phone number that starts a call -->
-          <div class="btn-row">
-            <!-- Two buttons -->
-            <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=130+Temple+Hill+Rd+New+Windsor+NY+12553">Get directions</a>
-            <!-- Opens directions in Maps -->
-            <a class="btn btn-ghost" href="https://wa.me/18455422688">Message on WhatsApp</a>
-            <!-- Opens a WhatsApp chat with the shop, the way Rubin's own site does -->
-            <a class="btn btn-ghost" href="https://www.facebook.com/rubinsautodetailing">See the work on Facebook</a>
-            <!-- Their Facebook page with before-and-after videos -->
-          </div>
-        </div>
-        <dl class="hours-table">
-          <!-- Hours as a list of day and time pairs -->
-          <div class="hours-row"><dt>Monday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Monday -->
-          <div class="hours-row"><dt>Tuesday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Tuesday -->
-          <div class="hours-row"><dt>Wednesday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Wednesday -->
-          <div class="hours-row"><dt>Thursday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Thursday -->
-          <div class="hours-row"><dt>Friday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Friday -->
-          <div class="hours-row"><dt>Saturday</dt><dd>8 AM – 6 PM</dd></div>
-          <!-- Saturday -->
-          <div class="hours-row closed"><dt>Sunday</dt><dd>Closed</dd></div>
-          <!-- Sunday, styled dimmer -->
-        </dl>
+    <!-- REVIEWS: exact words, kept in the language they were written in -->
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title"><span>4.9</span> <i data-i18n="reviewsTitle">from 74 Google reviews</i></h2>
+      <p class="count" data-i18n="count">73 of 74 are five stars.</p>
+      <div class="cards">
+        <blockquote class="card card-big"><p>"I had a paint colorant stain on my leather seats in my vehicle that I drove around with for years because I didn’t think it could be removed. Before I sold the car I brought it to him to get it detailed and when I picked up the vehicle the paint stain was gone…"</p><cite>Victoria L.</cite></blockquote>
+        <blockquote class="card"><p>"My 2011 Sonata with 220,000 miles on it, is a different story. That car is used and abused, but Rubin's was able to bring it back to its former glory."</p><cite>Mario D.</cite></blockquote>
+        <blockquote class="card"><p>"I had Rubin apply a ceramic coating treatment and could not be happier with the job he did. Great service, quality work, and reasonably priced."</p><cite data-i18n="cite3">New car, parked outside</cite></blockquote>
+        <blockquote class="card"><p>"Rubin provides exceptional service in detailing all of my cars."</p><cite>Jose Z.</cite></blockquote>
       </div>
+      <p class="replies" data-i18n="replies">Rubin answers his reviews, usually with one word: "Gracias."</p>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div>
+        <h2 id="visit-title" data-i18n="visitTitle">130 Temple Hill Road</h2>
+        <p class="addr">130 Temple Hill Rd<br>New Windsor, NY 12553</p>
+        <p data-i18n="visitP">English or Spanish, call or WhatsApp to set up a time.</p>
+        <div class="visit-actions">
+          <a class="btn btn-wax" href="https://wa.me/18455422688" data-i18n="whatsapp">WhatsApp Rubin</a>
+          <a class="btn btn-line" href="tel:+18455422688" data-i18n="call">Call 845-542-2688</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Rubin's+Auto+Detailing,+130+Temple+Hill+Rd,+New+Windsor,+NY" data-i18n="directions">Directions</a>
+        </div>
+      </div>
+      <table class="week">                                                              <!-- hours; today gets highlighted -->
+        <caption data-i18n="hours">Hours</caption>
+        <tr data-days="1"><th data-i18n="d1">Monday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="2"><th data-i18n="d2">Tuesday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="3"><th data-i18n="d3">Wednesday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="4"><th data-i18n="d4">Thursday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="5"><th data-i18n="d5">Friday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="6"><th data-i18n="d6">Saturday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="0"><th data-i18n="d0">Sunday</th><td data-i18n="closed">Closed</td></tr>
+      </table>
+      <iframe class="map" title="Map to Rubin's Auto Detailing" loading="lazy" src="https://www.google.com/maps?q=Rubin's+Auto+Detailing,+130+Temple+Hill+Rd,+New+Windsor,+NY&amp;output=embed"></iframe> <!-- map -->
     </section>
   </main>
 
-  <nav class="action-bar" aria-label="Quick actions">
-    <!-- Bar pinned to the bottom of phone screens -->
-    <a class="action-main" href="tel:+18455422688">Call</a>
-    <!-- Starts a phone call -->
-    <a href="https://wa.me/18455422688">WhatsApp</a>
-    <!-- Opens a WhatsApp chat -->
-    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=130+Temple+Hill+Rd+New+Windsor+NY+12553">Directions</a>
-    <!-- Opens directions in Maps -->
-  </nav>
-
-  <footer class="site-footer wrap">
-    <!-- Small print at the bottom -->
-    <p>© 2026 Rubin's Auto Detailing · New Windsor, NY</p>
-    <!-- Business name line -->
-    <p>Concept by <a href="https://guerz.lol">Guerz</a> · Photos are illustrations</p>
-    <!-- Credit, plus an honest note that the photos aren't Rubin's own -->
+  <footer class="foot">
+    <p data-i18n="foot1">Rubin's Auto Detailing, 130 Temple Hill Rd, New Windsor, NY. Hours and reviews from Google; quotes are exact and stay in the words they were written in.</p>
+    <p data-i18n="foot2">Concept by <a href="https://guerz.lol/websites.html">Guerz</a>, December 2026. Hand tracking runs on your device.</p>
   </footer>
 
-  <script src="compare.js" defer></script>
-  <!-- Loads the slider script after the page is built; without it the page still works -->
+  <video id="cam" playsinline muted hidden></video>                                  <!-- camera feed for hand mode, never shown -->
+  <script src="js/wash.js?v=20261225a"></script>                                    <!-- the panel, the water, the language switch, the open badge -->
 </body>
 </html>
