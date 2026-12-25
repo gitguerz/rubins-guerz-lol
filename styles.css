@@ -41,7 +41,7 @@ h2 { font-size: clamp(32px, 4.4vw, 54px); }                    /* section headin
 .nav { display: flex; gap: 22px; margin-right: auto; }         /* links */
 .nav a { text-decoration: none; font-weight: 600; }            /* plain */
 .nav a:hover { color: var(--wax); }                            /* wax on hover */
-.lang { min-width: 46px; min-height: 40px; border-radius: 999px; border: 2px solid var(--wax); background: transparent; color: var(--wax); font: 700 14px/1 var(--head); cursor: pointer; } /* the language switch */
+.lang { min-width: 46px; min-height: 40px; border-radius: 999px; border: 2px solid var(--wax); background: transparent; color: var(--wax); font: 700 14px/1 var(--head); display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; text-decoration: none; } /* the language switch */
 .lang:hover { background: var(--wax); color: #1d1600; }        /* filled on hover */
 .open-badge { margin: 0; font-weight: 600; font-size: 14px; }  /* open or closed */
 .open-badge::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 7px; border-radius: 50%; background: #7a848e; } /* grey dot */
@@ -111,3 +111,10 @@ h2 { font-size: clamp(32px, 4.4vw, 54px); }                    /* section headin
   .bays, .cards { grid-template-columns: 1fr; }                /* one column */
   .visit { grid-template-columns: 1fr; }                       /* one column */
 }
+
+/* ---------- accessibility ---------- */
+:focus-visible { outline: 3px solid #111 !important; outline-offset: 3px !important; box-shadow: 0 0 0 3px #fff !important; } /* a two-tone ring, visible on light and dark */
+main:focus { outline: none !important; box-shadow: none !important; } /* the skip link lands here without boxing the page */
+html { scroll-padding-top: 6.5rem; }                          /* the sticky header never covers what has focus */
+.skip { position: absolute; left: -999px; top: 8px; z-index: 60; padding: 12px 16px; background: #111; color: #fff; font-weight: 700; } /* tucked away */
+.skip:focus { left: 8px; }                                    /* slides in for keyboards */

@@ -13,41 +13,14 @@ const handBtn = document.getElementById('hand-on');                  // "Use my 
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches; // people who asked for less motion
 
 // ---------- words, in both languages ----------
-const ES = {
-  concept: 'Página de muestra hecha por <a href="https://guerz.lol/websites.html">Guerz</a>. No es el sitio oficial de Rubin. El panel del carro y el agua están dibujados con código.',
-  nav1: 'Servicios', nav2: 'Reseñas', nav3: 'Horario y visita', whatsapp: 'WhatsApp a Rubin',
-  h1: 'Lávalo. Cúbrelo. <span>Mira la lluvia.</span>', step1: 'Lavar', step2: 'Cubrir', step3: 'Prueba de lluvia',
-  hint1: 'Arrastra sobre el lodo para quitarlo a presión.', auto: 'Lávalo por mí', hand: 'Usar mi mano', call: 'Llamar al 845-542-2688',
-  privacy: 'La cámara se queda en tu dispositivo. Nada se graba ni se sube.',
-  servicesTitle: 'Por dentro y por fuera, cada rincón', years: 'Casi 28 años detallando, según cuenta el propio Rubin.',
-  sv1: 'Lavado y exterior', sv1p: 'Lavado y detallado hasta que vuelve el brillo.',
-  sv2: 'Interior completo', sv2p: 'Asientos, alfombras, tapetes y cada superficie, para el carro de diario y para el que ha sufrido.',
-  sv3: 'Manchas y cuero', sv3p: 'Hasta las manchas que ya diste por perdidas. Una clienta tuvo pintura en su cuero por años.',
-  sv4: 'Recubrimiento cerámico', sv4p: 'Para carros que viven afuera. El agua hace gotas y resbala, igual que en la demostración de arriba.',
-  quoteNote: 'Cada carro es distinto, así que el precio es por cotización. Manda una foto por WhatsApp.',
-  reviewsTitle: 'en 74 reseñas de Google', count: '73 de 74 son de cinco estrellas.', cite3: 'Carro nuevo, estacionado afuera',
-  replies: 'Rubin contesta sus reseñas, casi siempre con una palabra: "Gracias."',
-  visitTitle: '130 Temple Hill Road', visitP: 'En inglés o en español, llama o escribe por WhatsApp para hacer tu cita.', directions: 'Cómo llegar',
-  hours: 'Horario', d1: 'Lunes', d2: 'Martes', d3: 'Miércoles', d4: 'Jueves', d5: 'Viernes', d6: 'Sábado', d0: 'Domingo', closed: 'Cerrado',
-  foot1: 'Rubin’s Auto Detailing, 130 Temple Hill Rd, New Windsor, NY. Horario y reseñas de Google; las citas son exactas y se quedan en el idioma en que se escribieron.',
-  foot2: 'Página de muestra por <a href="https://guerz.lol/websites.html">Guerz</a>, diciembre de 2026. El seguimiento de la mano funciona en tu dispositivo.',
-};
 const LIVE = {                                                       // lines the script changes as you play
-  en: { progress: n => `${n}% clean. Keep going.`, hint2: 'Clean. Now coat it: swipe across the door.', hint3: 'Coated. Here comes the rain…', hint4: 'That’s ceramic. Water can’t hold on.', auto2: 'Coat it for me', auto3: 'Do it again', handOff: 'Camera off', handStart: 'Starting camera…', handNo: 'Camera unavailable', handHint: 'Point at the door. Your hand is the wand.', open: 'Open now', closed: 'Closed now' },
-  es: { progress: n => `${n}% limpio. Sigue.`, hint2: 'Limpio. Ahora el recubrimiento: desliza a lo ancho de la puerta.', hint3: 'Recubierto. Aquí viene la lluvia…', hint4: 'Eso es cerámica. El agua no se queda.', auto2: 'Cúbrelo por mí', auto3: 'Otra vez', handOff: 'Apagar cámara', handStart: 'Abriendo cámara…', handNo: 'Cámara no disponible', handHint: 'Apunta a la puerta. Tu mano es la manguera.', open: 'Abierto ahora', closed: 'Cerrado ahora' },
+  en: { progress: n => `${n}% clean. Keep going.`, hint2: 'Clean. Now coat it: swipe across the door.', hint3: 'Coated. Here comes the rain…', hint4: 'That’s ceramic. Water can’t hold on.', auto2: 'Coat it for me', auto3: 'Do it again', handOff: 'Turn camera off', handStart: 'Starting camera…', handNo: 'Camera unavailable', noCam: 'No camera here. The mouse, a finger or the buttons all work.', handHint: 'Point at the door. Your hand is the wand.', open: 'Open now', closed: 'Closed now' },
+  es: { progress: n => `${n}% limpio. Sigue.`, hint2: 'Limpio. Ahora el recubrimiento: desliza a lo ancho de la puerta.', hint3: 'Recubierto. Aquí viene la lluvia…', hint4: 'Eso es cerámica. El agua no se queda.', auto2: 'Cúbrelo por mí', auto3: 'Otra vez', handOff: 'Apagar cámara', handStart: 'Abriendo cámara…', handNo: 'Cámara no disponible', noCam: 'No hay cámara. El ratón, el dedo o los botones también funcionan.', handHint: 'Apunta a la puerta. Tu mano es la manguera.', open: 'Abierto ahora', closed: 'Cerrado ahora' },
 };
-const EN = {};                                                       // the English, read from the page once
-document.querySelectorAll('[data-i18n]').forEach(el => { EN[el.dataset.i18n] = el.innerHTML; }); // remember it
-let lang = 'en';                                                     // current language
+const PAGE = {};                                                     // this page's own words, English or Spanish
+document.querySelectorAll('[data-i18n]').forEach(el => { PAGE[el.dataset.i18n] = el.innerHTML; }); // remember them, so buttons can go back to their first label
+const lang = document.documentElement.lang === 'es' ? 'es' : 'en';   // which page this is
 const L = () => LIVE[lang];                                          // the live lines for it
-function setLang(next) {                                             // switch the whole page
-  lang = next; const dict = lang === 'es' ? ES : EN;
-  document.querySelectorAll('[data-i18n]').forEach(el => { const v = dict[el.dataset.i18n]; if (v) el.innerHTML = v; }); // our own fixed strings only
-  document.documentElement.lang = lang;                              // tell browsers and screen readers
-  const b = document.getElementById('lang'); b.textContent = lang === 'es' ? 'EN' : 'ES'; b.setAttribute('aria-label', lang === 'es' ? 'English' : 'Español'); // the switch shows the other language
-  refreshLive(); openState();                                        // the changing lines too
-}
-document.getElementById('lang').addEventListener('click', () => setLang(lang === 'en' ? 'es' : 'en')); // the switch
 
 // ---------- the panel ----------
 let W = 0, H = 0, dpr = 1, step = 1, dirtLeft = 1, coat = [], beads = [], drops = [], spray = []; // state
@@ -108,12 +81,12 @@ function check() {                                                   // move to 
   if (step === 1) {
     measure();
     if (dirtLeft < .06) { dctx.clearRect(0, 0, W, H); step = 2; coat = []; lastCoatX = null; refreshLive(); } // clean: on to the coat
-    else hint.textContent = L().progress(Math.round((1 - dirtLeft) * 100)); // how clean so far
+    else { const msg = L().progress(Math.round((1 - dirtLeft) * 10) * 10); if (hint.textContent !== msg) hint.textContent = msg; } // how clean so far
   } else if (step === 2 && coat.filter(Boolean).length >= BINS) { step = 3; rainStart = performance.now(); refreshLive(); } // coated: let it rain
 }
 function refreshLive() {                                             // the step pills, hint and button for where we are
   ['s1', 's2', 's3'].forEach((id, i) => { const el = document.getElementById(id); el.classList.toggle('on', i + 1 === step && !(step === 3 && rainStart && performance.now() - rainStart > 4500)); el.classList.toggle('done', i + 1 < step || (step === 3 && performance.now() - rainStart > 4500)); }); // pills
-  if (step === 1) { hint.textContent = lang === 'es' ? ES.hint1 : EN.hint1; autoBtn.textContent = lang === 'es' ? ES.auto : EN.auto; } // wash
+  if (step === 1) { hint.textContent = PAGE.hint1; autoBtn.textContent = PAGE.auto; } // wash
   if (step === 2) { hint.textContent = L().hint2; autoBtn.textContent = L().auto2; } // coat
   if (step === 3) { hint.textContent = performance.now() - rainStart > 4500 ? L().hint4 : L().hint3; autoBtn.textContent = L().auto3; } // rain
 }
@@ -182,10 +155,10 @@ handBtn.addEventListener('click', async () => {                      // "Use my 
       const files = await vision.FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'); // its engine
       landmarker = await vision.HandLandmarker.createFromOptions(files, { baseOptions: { modelAssetPath: 'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task', delegate: 'GPU' }, runningMode: 'VIDEO', numHands: 1 }); // one hand
     }
-    camOn = true; handBtn.setAttribute('aria-pressed', 'true'); handBtn.textContent = L().handOff; // on
+    camOn = true; handBtn.textContent = L().handOff; // on
     hint.textContent = L().handHint;                                 // new instruction
     watch(video);                                                    // start watching
-  } catch (err) { handBtn.textContent = L().handNo; }               // no camera or no permission
+  } catch (err) { handBtn.textContent = L().handNo; hint.textContent = L().noCam; }               // no camera or no permission
 });
 function watch(video) {                                              // follow the index fingertip
   if (!camOn) return;
@@ -198,7 +171,7 @@ function watch(video) {                                              // follow t
 function stopCam() {                                                 // camera off
   camOn = false; nozzle = null; const v = document.getElementById('cam');
   if (v.srcObject) v.srcObject.getTracks().forEach(t => t.stop());   // release the camera
-  v.srcObject = null; handBtn.setAttribute('aria-pressed', 'false'); handBtn.textContent = lang === 'es' ? ES.hand : EN.hand; refreshLive(); // back to start
+  v.srcObject = null; handBtn.textContent = PAGE.hand; refreshLive(); // back to start
 }
 
 // ---------- loop ----------
@@ -216,4 +189,3 @@ function openState() {
   document.querySelectorAll('.week tr').forEach(r => r.classList.toggle('is-today', r.dataset.days === String(d))); // today
 }
 openState();
-if ((navigator.language || '').toLowerCase().startsWith('es')) setLang('es'); // Spanish browsers start in Spanish (after everything is set up)

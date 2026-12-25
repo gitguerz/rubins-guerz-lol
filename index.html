@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">                                                       <!-- text encoding -->
   <meta name="viewport" content="width=device-width, initial-scale=1">         <!-- fit phones -->
-  <title>Rubin's Auto Detailing, New Windsor NY | Concept by Guerz</title>     <!-- tab title -->
-  <meta name="description" content="Concept homepage for Rubin's Auto Detailing at 130 Temple Hill Rd in New Windsor, NY. Hand washes, interiors, stain removal and ceramic coating. 4.9 stars from 74 Google reviews. English y español."> <!-- search snippet -->
+  <title>Rubin's Auto Detailing | New Windsor, NY Car Detailing (concept by Guerz)</title>     <!-- tab title -->
+  <meta name="description" content="Hand washes, interiors, stain removal and ceramic coating at 130 Temple Hill Rd, New Windsor, NY. English y español. Call or WhatsApp Rubin."> <!-- search snippet -->
   <meta name="robots" content="noindex">                                       <!-- a concept, keep it out of search -->
   <link rel="preconnect" href="https://fonts.googleapis.com">                  <!-- warm up the font server -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>         <!-- and its file server -->
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rubik:wght@400;600&display=swap" rel="stylesheet"> <!-- squared-off Chakra Petch for headings, Rubik to read -->
-  <link rel="stylesheet" href="styles.css?v=20261225a">                        <!-- all the styles, date-stamped so browsers fetch the new file -->
+  <link rel="stylesheet" href="styles.css?v=20261225c">                        <!-- all the styles, date-stamped so browsers fetch the new file -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AutoWash",
-    "name": "Rubin's Auto Detailing",
+    "name": "Rubin's Auto Detailing", "description": "Hand washes, interiors, stain removal and ceramic coating at 130 Temple Hill Rd, New Windsor, NY. English y español. Call or WhatsApp Rubin.", "image": "https://rubins.guerz.lol/images/og.jpg",
     "telephone": "+1-845-542-2688",
     "url": "https://rubinsautodetailing.us/",
     "address": { "@type": "PostalAddress", "streetAddress": "130 Temple Hill Rd", "addressLocality": "New Windsor", "addressRegion": "NY", "postalCode": "12553", "addressCountry": "US" },
@@ -22,13 +22,25 @@
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "08:00", "closes": "18:00" }
     ],
-    "knowsLanguage": ["en", "es"],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.9, "reviewCount": 74 }
+    "knowsLanguage": ["en", "es"]
   }
   </script> <!-- facts for search engines and maps -->
+  <link rel="canonical" href="https://rubins.guerz.lol/">                          <!-- the one true address of this page -->
+  <link rel="alternate" hreflang="en" href="https://rubins.guerz.lol/">        <!-- the English page -->
+  <link rel="alternate" hreflang="es" href="https://rubins.guerz.lol/es/">     <!-- the Spanish page -->
+  <link rel="alternate" hreflang="x-default" href="https://rubins.guerz.lol/"> <!-- everyone else -->
+  <meta property="og:type" content="website">                  <!-- link previews: what this is -->
+  <meta property="og:title" content="Rubin's Auto Detailing | New Windsor, NY Car Detailing (concept by Guerz)"> <!-- link previews: headline -->
+  <meta property="og:description" content="Hand washes, interiors, stain removal and ceramic coating at 130 Temple Hill Rd, New Windsor, NY. English y español. Call or WhatsApp Rubin."> <!-- link previews: blurb -->
+  <meta property="og:url" content="https://rubins.guerz.lol/">                     <!-- link previews: address -->
+  <meta property="og:locale" content="en_US">                  <!-- link previews: language -->
+  <meta property="og:image" content="https://rubins.guerz.lol/images/og.jpg"> <!-- link previews: picture -->
+  <meta property="og:image:alt" content="A car door covered in mud"> <!-- and its description -->
+  <meta name="twitter:card" content="summary_large_image">     <!-- big picture on X -->
 </head>
 <body>
-  <p class="concept" data-i18n="concept">Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Rubin's official site. The car panel and the water are drawn in code.</p> <!-- honest banner -->
+  <a class="skip" href="#main">Skip to content</a>                                     <!-- keyboard shortcut past the header -->
+  <aside aria-label="About this concept"><p class="concept" data-i18n="concept">Concept homepage by <a href="https://guerz.lol/websites.html">Guerz</a>. Not Rubin's official site. The car panel and the water are drawn in code.</p></aside> <!-- honest banner -->
 
   <header class="top">
     <a class="brand" href="#main">Rubin's <b>Auto Detailing</b></a>                <!-- name -->
@@ -37,12 +49,12 @@
       <a href="#reviews" data-i18n="nav2">Reviews</a>
       <a href="#visit" data-i18n="nav3">Hours &amp; visit</a>
     </nav>
-    <button type="button" class="lang" id="lang" aria-label="Español">ES</button>  <!-- English / español switch -->
+    <a class="lang" href="es/" lang="es" hreflang="es">Español</a>               <!-- the Spanish page, a real address Google can find -->
     <p class="open-badge" id="open-badge">Mon to Sat</p>                           <!-- the script turns this into open or closed -->
     <a class="btn btn-wax" href="https://wa.me/18455422688" data-i18n="whatsapp">WhatsApp Rubin</a> <!-- his real WhatsApp -->
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <!-- HERO: wash it, coat it, rain test -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
@@ -50,7 +62,7 @@
         <ol class="steps" aria-label="Steps">                                       <!-- where you are -->
           <li id="s1" class="on" data-i18n="step1">Wash</li><li id="s2" data-i18n="step2">Coat</li><li id="s3" data-i18n="step3">Rain test</li>
         </ol>
-        <p class="hint" id="hint" data-i18n="hint1">Drag across the mud to blast it off.</p> <!-- what to do -->
+        <p class="hint" id="hint" role="status" data-i18n="hint1">Drag across the mud to blast it off.</p> <!-- what to do -->
         <div class="hero-actions">
           <button type="button" class="btn btn-ghost" id="auto" data-i18n="auto">Wash it for me</button> <!-- does the step for you -->
           <button type="button" class="btn btn-ghost" id="hand-on" data-i18n="hand">Use my hand</button>  <!-- camera -->
@@ -58,7 +70,7 @@
         </div>
         <p class="privacy" data-i18n="privacy">The camera stays on your device. Nothing is recorded or uploaded.</p> <!-- privacy promise -->
       </div>
-      <canvas id="panel" aria-label="A glossy blue car door covered in mud. Drag to pressure-wash it, then coat it and watch rain bead off."></canvas> <!-- the car panel -->
+      <canvas role="img" id="panel" aria-label="A glossy blue car door covered in mud. Drag to pressure-wash it, then coat it and watch rain bead off."></canvas> <!-- the car panel -->
     </section>
 
     <!-- SERVICES -->
@@ -101,13 +113,13 @@
       </div>
       <table class="week">                                                              <!-- hours; today gets highlighted -->
         <caption data-i18n="hours">Hours</caption>
-        <tr data-days="1"><th data-i18n="d1">Monday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="2"><th data-i18n="d2">Tuesday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="3"><th data-i18n="d3">Wednesday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="4"><th data-i18n="d4">Thursday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="5"><th data-i18n="d5">Friday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="6"><th data-i18n="d6">Saturday</th><td>8 AM – 6 PM</td></tr>
-        <tr data-days="0"><th data-i18n="d0">Sunday</th><td data-i18n="closed">Closed</td></tr>
+        <tr data-days="1"><th scope="row" data-i18n="d1">Monday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="2"><th scope="row" data-i18n="d2">Tuesday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="3"><th scope="row" data-i18n="d3">Wednesday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="4"><th scope="row" data-i18n="d4">Thursday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="5"><th scope="row" data-i18n="d5">Friday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="6"><th scope="row" data-i18n="d6">Saturday</th><td>8 AM – 6 PM</td></tr>
+        <tr data-days="0"><th scope="row" data-i18n="d0">Sunday</th><td data-i18n="closed">Closed</td></tr>
       </table>
       <iframe class="map" title="Map to Rubin's Auto Detailing" loading="lazy" src="https://www.google.com/maps?q=Rubin's+Auto+Detailing,+130+Temple+Hill+Rd,+New+Windsor,+NY&amp;output=embed"></iframe> <!-- map -->
     </section>
@@ -118,7 +130,7 @@
     <p data-i18n="foot2">Concept by <a href="https://guerz.lol/websites.html">Guerz</a>, December 2026. Hand tracking runs on your device.</p>
   </footer>
 
-  <video id="cam" playsinline muted hidden></video>                                  <!-- camera feed for hand mode, never shown -->
-  <script src="js/wash.js?v=20261225a"></script>                                    <!-- the panel, the water, the language switch, the open badge -->
+  <video id="cam" playsinline muted hidden aria-hidden="true" tabindex="-1"></video>                                  <!-- camera feed for hand mode, never shown -->
+  <script src="js/wash.js?v=20261225c"></script>                                    <!-- the panel, the water, the language switch, the open badge -->
 </body>
 </html>
